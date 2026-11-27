@@ -1,0 +1,10 @@
+node_modules/
+.next/
+out/
+storage/
+.pgdata/
+.env
+*.log
+playwright-report/
+test-results/
+coverage/
